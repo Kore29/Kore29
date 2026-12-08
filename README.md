@@ -2,7 +2,6 @@
 
 Developer exploring where fullstack web meets artificial intelligence.
 
-- **Stack:** TypeScript · Python · Java · React
 - **Studying:** Computer Engineering in Barcelona
 - **Into:** Arch Linux, home lab, automation and tinkering
 - **Focus:** clean code and scalable systems
